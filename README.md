@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0540-single-element-in-a-sorted-array) |
 | [0565-array-nesting](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0565-array-nesting) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0905-sort-array-by-parity) |
 | [0932-beautiful-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0932-beautiful-array) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0059-spiral-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3379-transformed-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3379-transformed-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3925-concatenate-array-with-reverse) |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0240-search-a-2d-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 ## Depth-First Search
 |  |
 | ------- |
