@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1486-xor-operation-in-an-array) |
+| [3133-minimum-array-end](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3133-minimum-array-end) |
 ## Array
 |  |
 | ------- |
