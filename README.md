@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3187-peaks-in-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3187-peaks-in-array) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3379-transformed-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3379-transformed-array) |
+| [3446-sort-matrix-by-diagonals](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3446-sort-matrix-by-diagonals) |
 | [3925-concatenate-array-with-reverse](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3925-concatenate-array-with-reverse) |
 ## Sorting
 |  |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1122-relative-sort-array) |
 | [1329-sort-the-matrix-diagonally](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1329-sort-the-matrix-diagonally) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3446-sort-matrix-by-diagonals](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3446-sort-matrix-by-diagonals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 | [1329-sort-the-matrix-diagonally](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1572-matrix-diagonal-sum) |
+| [3446-sort-matrix-by-diagonals](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3446-sort-matrix-by-diagonals) |
 ## Depth-First Search
 |  |
 | ------- |
