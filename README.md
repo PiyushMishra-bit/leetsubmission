@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0330-patching-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0330-patching-array) |
 | [0410-split-array-largest-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0542-01-matrix) |
 | [0565-array-nesting](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0565-array-nesting) |
 | [0704-binary-search](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0097-interleaving-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0097-interleaving-string) |
 | [0410-split-array-largest-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0678-valid-parenthesis-string) |
 | [1416-restore-the-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1416-restore-the-array) |
 ## Greedy
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0542-01-matrix) |
 | [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 | [1329-sort-the-matrix-diagonally](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1572-matrix-diagonal-sum) |
@@ -247,4 +250,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3187-peaks-in-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3187-peaks-in-array) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
