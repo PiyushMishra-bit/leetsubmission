@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1470-shuffle-the-array) |
 | [1528-shuffle-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1528-shuffle-string) |
 | [1572-matrix-diagonal-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1572-matrix-diagonal-sum) |
+| [1929-concatenation-of-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1991-find-the-middle-index-in-array) |
 | [2451-odd-string-difference](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2451-odd-string-difference) |
 | [3046-split-the-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3046-split-the-array) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1929-concatenation-of-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1929-concatenation-of-array) |
 | [3379-transformed-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3379-transformed-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3925-concatenate-array-with-reverse) |
 ## Sliding Window
