@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0004-median-of-two-sorted-arrays) |
+| [0016-3sum-closest](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0075-sort-colors) |
 | [0767-reorganize-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0767-reorganize-string) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0125-valid-palindrome) |
