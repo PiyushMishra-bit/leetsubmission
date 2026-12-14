@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0231-power-of-two) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0043-multiply-strings](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0043-multiply-strings) |
 | [0097-interleaving-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0344-reverse-string) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1910-remove-all-occurrences-of-a-substring) |
