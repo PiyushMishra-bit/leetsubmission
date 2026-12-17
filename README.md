@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1991-find-the-middle-index-in-array) |
 | [2451-odd-string-difference](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2451-odd-string-difference) |
+| [2966-divide-array-into-arrays-with-max-difference](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3046-split-the-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3046-split-the-array) |
 | [3151-special-array-i](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3151-special-array-i) |
 | [3152-special-array-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3152-special-array-ii) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1122-relative-sort-array) |
 | [1329-sort-the-matrix-diagonally](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1329-sort-the-matrix-diagonally) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2966-divide-array-into-arrays-with-max-difference](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 | [3446-sort-matrix-by-diagonals](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3446-sort-matrix-by-diagonals) |
 ## Heap (Priority Queue)
 |  |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0767-reorganize-string) |
 | [0942-di-string-match](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0942-di-string-match) |
+| [2966-divide-array-into-arrays-with-max-difference](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2966-divide-array-into-arrays-with-max-difference) |
 ## Prefix Sum
 |  |
 | ------- |
