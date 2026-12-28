@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0240-search-a-2d-matrix-ii) |
 | [0330-patching-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0330-patching-array) |
 | [0410-split-array-largest-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0410-split-array-largest-sum) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0229-majority-element-ii) |
 | [0767-reorganize-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0767-reorganize-string) |
 | [0905-sort-array-by-parity](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1122-relative-sort-array) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0073-set-matrix-zeroes) |
+| [0229-majority-element-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0229-majority-element-ii) |
 | [0567-permutation-in-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0567-permutation-in-string) |
 | [0767-reorganize-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0767-reorganize-string) |
 | [1122-relative-sort-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1122-relative-sort-array) |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0229-majority-element-ii) |
 | [0767-reorganize-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0767-reorganize-string) |
 | [1122-relative-sort-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1122-relative-sort-array) |
 | [3046-split-the-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3046-split-the-array) |
@@ -280,4 +284,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
