@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/1486-xor-operation-in-an-array) |
 | [2235-add-two-integers](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2235-add-two-integers) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/3232-find-if-digit-game-can-be-won) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0767-reorganize-string) |
 | [0942-di-string-match](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/0942-di-string-match) |
 | [2966-divide-array-into-arrays-with-max-difference](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/2966-divide-array-into-arrays-with-max-difference) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/PiyushMishra-bit/leetsubmission/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Prefix Sum
 |  |
 | ------- |
